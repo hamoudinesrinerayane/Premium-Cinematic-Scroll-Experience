@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmic Odyssey | Immersive Space Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollToPlugin.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.3/howler.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-container">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+
+<section id="scene1" class="active">
+<div class="glow glow-1"></div>
+<div class="glow glow-2"></div>
+<div id="particles-js"></div>
+<div class="bg"></div>
+<div class="content">
+<h1><span class="typing-text">Cosmic Odyssey</span></h1>
+<p><span class="typing-text">An immersive scroll journey through the cosmos where every interaction tells a story</span></p>
+</div>
+<div class="scroll-hint" id="scrollHint">
+<span>Begin Exploration</span>
+<div class="arrow"></div>
+</div>
+</section>
+
+
+<section id="scene2">
+<div class="bg"></div>
+<div class="content">
+<h2><span class="typing-text">Quantum Ignition</span></h2>
+<p><span class="typing-text">The singularity engine awakens, bending spacetime for our celestial voyage</span></p>
+</div>
+<div class="character astronaut" id="astronaut"></div>
+</section>
+
+
+<section id="scene3">
+<div class="bg"></div>
+<div class="content">
+<h2><span class="typing-text">Nebula Passage</span></h2>
+<p><span class="typing-text">Traversing the cosmic filaments where stars are born and light bends</span></p>
+</div>
+<div class="character astronaut" id="astronaut2"></div>
+</section>
+
+
+<section id="scene4">
+<div class="bg"></div>
+<div class="planet" id="planet"></div>
+<div class="content">
+<h2><span class="typing-text">Anomaly Detection</span></h2>
+<p><span class="typing-text">Unknown signatures emerge from quantum foam - intelligence or illusion?</span></p>
+</div>
+<div class="character spaceship" id="spaceship"></div>
+</section>
+
+
+<section id="scene5">
+<div class="bg"></div>
+<div class="content">
+<h2><span class="typing-text">Singularity</span></h2>
+<p><span class="typing-text">The veil lifts revealing the holographic nature of our universe</span></p>
+</div>
+</section>
+
+
+<section id="scene6">
+<div class="content">
+<h2><span class="typing-text">Infinite Loop</span></h2>
+<p><span class="typing-text">The journey never ends, only transforms across dimensions</span></p>
+<p><span class="typing-text">Return to the beginning to experience quantum superposition</span></p>
+</div>
+<div class="scroll-hint" id="returnHint">
+<span>Restart Odyssey</span>
+<div class="arrow" style="transform: rotate(-135deg) translateY(5px);"></div>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
